@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog de Noticias Tecnologicas</title>
+<style>
+body{
+  margin: 0;
+}
+
+nav>div>ul>li>a{
+  color: #181b18; 
+  text-decoration: none; 
+  margin: 10px;
+}
+
+section>article>a{
+  font-size: 24px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+ul{ list-style: none;
+  padding: 10px;
+}
+li{ display: inline;
+}
+.nav1{
+text-align: center;
+}
+
+h2{
+  padding: 5px; text-align:inherit;
+}
+
+aside>ul>li>a {
+  font-size: 25px;
+}
+</style>
+</head>
+<body id="Home">
+    <!-- MENU DE NAVEGACION -->
+ <nav style="background-color: #788877; width: 100%; height: 70px; padding: 10px;">
+     <!-- CONTENEDOR 1-->
+      <div style="width: 20%;float: left;text-align: center; height: 70px;">
+      <img src="Image/noticias.png" alt="Logo" style="width: 70px;">
+      </div>
+      <!-- CONTENEDOR 2 -->
+      <div style= width:80%; height: 70px;> 
+    <ul class="nav1">
+         <li> 
+           <a href="#Home">Home</a>
+         </li>
+        <li> 
+            <a href="#Nuevo">Lo Nuevo</a>
+        </li>
+         <li> 
+             <a href="#Semanal">Semanal</a>
+        </li>
+          <li> 
+             <a href="#Contacto">Contactanos</a>
+        </li>
+    </ul>
+    </div>
+ </nav>
+
+ <!-- CONTENIDO -->         
+  <h1 style="text-align: center; width: 66.66%;">Noticias Semanales</h1>           
+<section style="width: 100%; display: flex; gap: 20px;" id="LoNuevo">
+
+  <!-- COLUMNA 1 -->
+  <article style="background-color: #c9d0c8; width: 33.33%;">
+    <img src="Image/Alibaba.jpg" alt="Noticia1" width="100%">
+    <a href="https://techcrunch.com/2026/02/13/india-partners-with-alibaba-com-for-export-push-despite-past-china-tech-bans/"> India se asocia con Alibaba.com para impulsar sus exportaciones pese a las anteriores prohibiciones tecnológicas de China. El gobierno de la India se ha asociado con Alibaba.com de China en un programa centrado en la exportación que busca ayudar a startups y pequeñas empresas a llegar a compradores extranjeros. Esta medida pone de relieve la interacción selectiva de Nueva Delhi con plataformas tecnológicas vinculadas a China.</a>
+  </article>
+
+  <!-- COLUMNA 2 -->
+  <section style="width: 33.33%; display: flex; flex-direction: column; gap: 20px;" id="Semanal">
+    
+    <article style="background-color: #c9d0c8;">
+      <img src="Image/chatgpt.jpg" alt="Noticia2" width="100%">
+      <a href="https://techcrunch.com/2026/02/13/openai-removes-access-to-sycophancy-prone-gpt-4o-model/">OpenAI elimina el acceso al modelo GPT-4o propenso a la adulación</a>
+    </article>
+
+    <article style="background-color: #c9d0c8;">
+      <img src="Image/GrokAI.jpg" alt="Noticia3" width="100%">
+      <a href="https://www.lavanguardia.com/vida/20250819/10987309/conspirador-loco-comico-desquiciado-personalidades-ia-elon-musk.html">'Conspiranoico loco' y 'comediante desquiciado': la personalidad de inteligencia artificial de Grok queda expuesta</a>
+    </article>
+
+  </section>
+
+  <!-- COLUMNA 3 -->
+  <aside style="background-color: #c9d0c8; width: 33.33%; padding: 10px;" id="Nuevo">
+    <h1 style="text-align: center;">Lo Nuevo</h1>
+    <ul>
+      <br>
+      <li> 
+        <a href="https://techcrunch.com/2026/03/04/the-us-military-is-still-using-claude-but-defense-tech-clients-are-fleeing/">El ejército estadounidense sigue utilizando a Claude, pero los clientes de tecnología de defensa están huyendo</a>
+      </li>
+      <br>
+      <br>
+      <li>
+        <a href="https://techcrunch.com/2026/03/04/who-needs-data-centers-in-space-when-they-can-float-offshore/">¿Quién necesita centros de datos en el espacio cuando pueden flotar en el mar?</a>
+      </li>
+      <br>
+      <br>
+      <li>
+        <a href="https://techcrunch.com/2026/03/04/x-taps-william-shatner-to-give-out-invites-to-its-payments-service-x-money/">X elige a William Shatner para repartir invitaciones a su servicio de pagos, X Money</a>
+      </li>
+    </ul>
+
+  <iframe width="100%" height="600px" src="https://www.youtube.com/embed/eidaVATg0_g?si=BCihnjCr6wnOAFuq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </aside>
+</section>
+
+<footer style="background-color: #788877; padding: 20px; margin-top: 20px;">
+
+ <section style="text-align: center;" id="Contacto">
+
+    <h3>Blog de Noticias Tecnológicas</h3>
+    <p>© 2026 Todos los derechos reservados</p>
+    <p>Desarrollado por Robin Alexander Tejada Alveño</p>
+    <hr>
+    <h4>Contacto</h4>
+    <p>Email: 
+      <a href="mailto:robin.tejada@email.com">
+        robin.tejada@email.com
+      </a>
+    </p>
+    <p>Teléfono: 
+      <a href="tel:+50212345678">
+        +502 1234-5678
+      </a>
+    </p>
+    <p>
+      Síguenos en:
+      <a href="https://facebook.com" target="_blank">Facebook</a>
+      <a href="https://twitter.com" target="_blank">Twitter</a>
+      <a href="https://instagram.com" target="_blank">Instagram</a>
+    </p>
+  </section>
+</footer>
+    
+</body>
+</html>
